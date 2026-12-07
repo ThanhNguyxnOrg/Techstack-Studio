@@ -40,4 +40,5 @@ jobs:
       tag: ${{ inputs.tag || 'latest' }}
       provenance: true
       dry_run: ${{ inputs.dry_run || false }}
-    secrets: inherit
+    secrets:
+      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
